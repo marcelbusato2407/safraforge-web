@@ -1,0 +1,155 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    font-family: var(--font-primary);
+}
+
+.bar {
+    display: flex;
+    gap: 2px;
+    height: 24px;
+}
+
+.emptyBar {
+    flex: 1;
+    border-radius: 4px;
+    background-color: var(--gray-100);
+}
+
+.segment {
+    min-width: 6px;
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+}
+
+.segment:first-child {
+    border-radius: 4px 0 0 4px;
+}
+
+.segment:last-child {
+    border-radius: 0 4px 4px 0;
+}
+
+.segment:only-child {
+    border-radius: 4px;
+}
+
+.fadedSegment {
+    opacity: 0.25;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    min-height: 56px;
+    padding: 8px 12px;
+    background-color: transparent;
+    border: none;
+    border-radius: 10px;
+    font-family: var(--font-primary);
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.item:hover:not(:disabled),
+.focusedItem {
+    background-color: var(--gray-50);
+}
+
+.item:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--green-focus);
+}
+
+.item:disabled {
+    cursor: default;
+}
+
+.selectedItem,
+.selectedItem:hover:not(:disabled) {
+    background-color: var(--gray-100);
+}
+
+.faded .name,
+.faded .value {
+    color: var(--gray-600);
+}
+
+.faded .key {
+    opacity: 0.35;
+}
+
+.key {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    border-radius: 6px;
+    color: var(--white);
+}
+
+.key svg {
+    width: 14px;
+    height: 14px;
+    stroke-width: 3;
+}
+
+.texts,
+.numbers {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.texts {
+    flex: 1;
+    min-width: 0;
+}
+
+.numbers {
+    align-items: flex-end;
+    flex-shrink: 0;
+}
+
+.name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--black);
+}
+
+.value {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--black);
+    font-variant-numeric: tabular-nums;
+}
+
+.detail,
+.percent {
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--gray-600);
+}
+
+.item:disabled .name,
+.item:disabled .value {
+    color: var(--gray-400);
+}

@@ -1,0 +1,40 @@
+.button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 180px;
+    height: 50px;
+    padding: 0 18px 0 12px;
+    background-color: var(--green-primary);
+    color: var(--white);
+    border-radius: 12px;
+    border: solid 2px var(--green-primary);
+    transition: background-color .15s;
+}
+
+.button:hover {
+    cursor: pointer;
+    background-color: var(--green-primary-hover);
+    border-color: var(--green-primary-hover);
+}
+
+.buttonIcon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.buttonText {
+    flex: 1;
+    font-family: var(--font-primary);
+    color: var(--white);
+    font-size: 18px;
+    white-space: nowrap;
+    text-align: center;
+}
+
+@media (max-width: 1500px) {
+    .button {
+        zoom: 0.8;
+    }
+}

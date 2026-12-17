@@ -1,0 +1,50 @@
+.overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.modal {
+    position: relative;
+    width: 1300px;
+    /*max-width: 90vw;*/
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--white);
+    border-radius: 16px;
+    padding: 24px 42px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+}
+
+.closeButton {
+    position: absolute;
+    right: 32px;
+    top: 24px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.closeButton:hover {
+    color: var(--red);
+}
+
+@media (max-width: 1500px) {
+    .modal {
+        width: 900px;
+    }
+}

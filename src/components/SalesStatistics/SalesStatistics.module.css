@@ -1,0 +1,185 @@
+.statistics {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding-bottom: 32px;
+    font-family: var(--font-primary);
+}
+
+.filterBar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+}
+
+.filters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tip {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 40px;
+    font-size: 15px;
+    font-weight: 300;
+    color: var(--gray-600);
+}
+
+.tip svg {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    color: var(--green-primary);
+}
+
+.activeFilters {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-height: 40px;
+}
+
+.activeFiltersTitle {
+    font-size: 15px;
+    font-weight: 300;
+    color: var(--gray-600);
+}
+
+.chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 36px;
+    max-width: 320px;
+    padding: 0 10px 0 14px;
+    background-color: var(--green-pale);
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-family: var(--font-primary);
+    font-size: 15px;
+    color: var(--green-dark);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: pointer;
+    transition: border-color 0.15s ease;
+}
+
+.chip:hover {
+    border-color: var(--green-primary);
+}
+
+.chip:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--green-focus);
+}
+
+.chipField {
+    font-weight: 300;
+}
+
+.chip svg {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+}
+
+.clear {
+    height: 36px;
+    padding: 0 12px;
+    background-color: transparent;
+    border: none;
+    border-radius: 10px;
+    font-family: var(--font-primary);
+    font-size: 15px;
+    color: var(--black-soft);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    cursor: pointer;
+}
+
+.clear:hover {
+    background-color: var(--gray-50);
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: opacity 0.2s ease;
+}
+
+.contentUpdating {
+    opacity: 0.55;
+    pointer-events: none;
+}
+
+.indicators {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.doubleGrid,
+.tripleGrid {
+    display: grid;
+    gap: 20px;
+    align-items: stretch;
+}
+
+.doubleGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tripleGrid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.separator {
+    width: 1px;
+    height: 24px;
+    margin: 0 4px;
+    background-color: var(--gray-150);
+}
+
+.initialLoading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 320px;
+    font-family: var(--font-primary);
+    font-size: 18px;
+    font-weight: 300;
+    color: var(--gray-600);
+}
+
+@media (max-width: 1300px) {
+    .indicators {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1100px) {
+    .tripleGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tripleGrid > :last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 900px) {
+    .indicators,
+    .doubleGrid,
+    .tripleGrid {
+        grid-template-columns: 1fr;
+    }
+}

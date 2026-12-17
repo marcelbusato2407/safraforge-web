@@ -1,0 +1,225 @@
+.container {
+    position: relative;
+    display: inline-flex;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 24px;
+    height: 24px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--gray-600);
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: var(--gray-300);
+}
+
+.activeButton {
+    color: var(--white);
+    background-color: var(--green-primary);
+}
+
+.activeButton:hover {
+    background-color: var(--green-primary-hover);
+}
+
+.panel {
+    position: fixed;
+    z-index: 20;
+    width: 240px;
+    max-width: calc(100vw - 32px);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px;
+    background-color: var(--white);
+    border: 1px solid var(--gray-300);
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+    font-family: var(--font-primary);
+    font-weight: 400;
+    text-align: left;
+    text-transform: none;
+    cursor: default;
+}
+
+.search {
+    padding: 8px 10px;
+    border: 1px solid var(--gray-300);
+    border-radius: 8px;
+    font-family: var(--font-primary);
+    font-size: 14px;
+}
+
+.list {
+    max-height: 180px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding-top: 6px;
+    border-top: 1px solid var(--gray-150);
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--black-soft);
+    cursor: pointer;
+}
+
+.option input {
+    cursor: pointer;
+}
+
+.empty {
+    font-size: 13px;
+    color: var(--gray-600);
+    padding: 4px 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 6px;
+    border-top: 1px solid var(--gray-150);
+}
+
+.cancel,
+.apply {
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-family: var(--font-primary);
+    font-size: 13px;
+    cursor: pointer;
+    border: 1px solid var(--brown);
+}
+
+.cancel {
+    background-color: var(--gray-100);
+}
+
+.cancel:hover {
+    background-color: var(--gray-150);
+}
+
+.apply {
+    background-color: var(--green-primary);
+    border-color: var(--green-primary);
+    color: var(--white);
+}
+
+.apply:hover {
+    background-color: var(--green-primary-hover);
+    border-color: var(--green-primary-hover);
+}
+
+.pill {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 44px;
+    max-width: 280px;
+    padding: 0 14px 0 16px;
+    background-color: var(--white);
+    border: 1px solid var(--gray-300);
+    border-radius: 12px;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    color: var(--black-soft);
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.pill:hover {
+    background-color: var(--gray-50);
+    border-color: var(--gray-400);
+}
+
+.pill:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--green-focus);
+}
+
+.activePill {
+    background-color: var(--green-pale);
+    border-color: var(--green-primary);
+}
+
+.activePill:hover {
+    background-color: var(--green-pale);
+    border-color: var(--green-primary-hover);
+}
+
+.pillTitle {
+    font-weight: 300;
+    color: var(--gray-600);
+    white-space: nowrap;
+}
+
+.activePill .pillTitle {
+    color: var(--green-dark);
+}
+
+.pillValue {
+    font-weight: 400;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.pillIcon {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    color: var(--gray-600);
+}
+
+.largePanel {
+    width: 300px;
+    gap: 12px;
+    padding: 16px;
+}
+
+.largePanel .search {
+    padding: 10px 12px;
+    font-size: 16px;
+}
+
+.largePanel .list {
+    max-height: 260px;
+    gap: 4px;
+}
+
+.largePanel .option {
+    min-height: 36px;
+    padding: 0 6px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.largePanel .option:hover {
+    background-color: var(--gray-50);
+}
+
+.largePanel .option input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--green-primary);
+}
+
+.largePanel .cancel,
+.largePanel .apply {
+    padding: 10px 18px;
+    font-size: 15px;
+}

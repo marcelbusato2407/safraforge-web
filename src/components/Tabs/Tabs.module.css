@@ -1,0 +1,61 @@
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tab {
+    height: 50px;
+    padding: 0 20px;
+    background-color: transparent;
+    border: none;
+    border-radius: 12px;
+    font-family: var(--font-primary);
+    font-size: 20px;
+    font-weight: 300;
+    color: var(--gray-600);
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.tab:hover {
+    background-color: var(--gray-50);
+    color: var(--black);
+}
+
+.tab:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--green-focus);
+}
+
+.activeTab,
+.activeTab:hover {
+    background-color: var(--gray-100);
+    color: var(--black);
+    font-weight: 500;
+}
+
+@media (max-width: 1500px) {
+    .menu {
+        gap: 4px;
+    }
+
+    .tab {
+        height: 40px;
+        padding: 0 14px;
+        border-radius: 8px;
+        font-size: 16px;
+    }
+}
+
+.small {
+    gap: 2px;
+}
+
+.small .tab {
+    height: 38px;
+    padding: 0 14px;
+    border-radius: 10px;
+    font-size: 15px;
+}

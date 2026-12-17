@@ -1,0 +1,293 @@
+/* Same container and top spacing as the other modules */
+.home {
+    height: 100%;
+    width: 88%;
+    max-width: 1280px;
+    padding: 2rem;
+    padding-top: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.title {
+    font-family: var(--font-primary);
+    font-size: 32px;
+    font-weight: 400;
+    color: var(--black);
+}
+
+.subtitle {
+    font-family: var(--font-primary);
+    color: var(--gray-600);
+    font-size: 16px;
+    font-weight: 300;
+    margin-top: 6px;
+}
+
+/* ---------- Shortcuts ---------- */
+
+.shortcuts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.shortcut {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    height: 44px;
+    padding: 0 18px;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    color: var(--black);
+    background-color: var(--white);
+    border: 1.5px solid var(--gray-300);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color .15s, border-color .15s;
+}
+
+.shortcut svg {
+    color: var(--green-primary);
+}
+
+.shortcut:hover {
+    background-color: var(--gray-50);
+    border-color: var(--gray-400);
+}
+
+/* ---------- KPIs ---------- */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.cards > div {
+    width: 100%;
+}
+
+/* ---------- Panels ---------- */
+
+.panel {
+    border: solid 1.8px var(--gray-300);
+    border-radius: 8px;
+    padding: 22px;
+    min-width: 0;
+}
+
+.panelTitle {
+    font-family: var(--font-primary);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--black);
+    margin-bottom: 16px;
+}
+
+.empty {
+    font-family: var(--font-primary);
+    font-size: 15px;
+    font-weight: 300;
+    color: var(--gray-600);
+    text-align: center;
+    padding: 24px 0;
+}
+
+/* ---------- Attention ---------- */
+
+.alerts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+}
+
+.alert {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: 8px;
+    background-color: var(--gray-50);
+    font-family: var(--font-primary);
+    color: var(--black);
+    text-decoration: none;
+}
+
+.clickable {
+    transition: background-color .15s;
+}
+
+.clickable:hover {
+    background-color: var(--gray-150);
+}
+
+.alertIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background-color: var(--yellow-pale);
+    color: var(--brown);
+}
+
+.alertIconNeutral {
+    background-color: var(--gray-150);
+}
+
+.alertText {
+    font-size: 15px;
+}
+
+.alertValue {
+    margin-left: auto;
+    font-size: 15px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.chevron {
+    flex-shrink: 0;
+    margin-left: auto;
+    color: var(--gray-400);
+}
+
+.alertValue + .chevron {
+    margin-left: 0;
+}
+
+.allClear {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-primary);
+    font-size: 15px;
+    font-weight: 300;
+    color: var(--green-dark);
+}
+
+/* ---------- Agenda + latest sales ---------- */
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.twoColumns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.agenda {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.day {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.dayLabel {
+    font-family: var(--font-primary);
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--gray-600);
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--gray-150);
+}
+
+.agendaItem {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 10px 8px;
+    border-radius: 8px;
+    font-family: var(--font-primary);
+    color: var(--black);
+    text-decoration: none;
+}
+
+.agendaItem:hover {
+    background-color: var(--gray-50);
+}
+
+.agendaIcon {
+    flex-shrink: 0;
+    color: var(--green-primary);
+}
+
+.agendaText {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.agendaTitle {
+    font-size: 15px;
+    font-weight: 300;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.agendaDetail {
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--gray-600);
+    margin-top: 2px;
+}
+
+.agendaValue {
+    margin-left: auto;
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+@media (max-width: 1500px) {
+    .home {
+        gap: 18px;
+    }
+    .title {
+        font-size: 26px;
+    }
+    .subtitle {
+        font-size: 14px;
+    }
+    .shortcut {
+        height: 38px;
+        padding: 0 14px;
+        font-size: 14px;
+    }
+    .panel {
+        padding: 18px;
+    }
+    .panelTitle {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+}
+
+@media (max-width: 900px) {
+    .twoColumns {
+        grid-template-columns: 1fr;
+    }
+}

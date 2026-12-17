@@ -1,0 +1,75 @@
+.field {
+    position: relative;
+    width: 160px;
+    height: 160px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    border: 1px dashed var(--gray-600);
+    overflow: hidden;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--gray-100);
+    transition: border-color .15s, background-color .15s;
+}
+
+.field:hover {
+    border-color: var(--brown);
+    background-color: var(--gray-150);
+}
+
+.dragging {
+    border-color: var(--brown);
+    background-color: var(--gray-150);
+}
+
+.withImage {
+    border-style: solid;
+    background-color: transparent;
+}
+
+.placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    color: var(--gray-600);
+    font-family: var(--font-primary);
+    font-size: 14px;
+    text-align: center;
+}
+
+.preview {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.remove {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    cursor: pointer;
+}
+
+.remove:hover {
+    background-color: rgba(0, 0, 0, 0.75);
+}
+
+@media (max-width: 640px) {
+    .field {
+        width: 100%;
+        height: 140px;
+    }
+}

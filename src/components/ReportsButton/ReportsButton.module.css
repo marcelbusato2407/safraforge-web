@@ -1,0 +1,40 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    height: 50px;
+    padding: 0 20px;
+    background-color: var(--white);
+    border: solid 1px var(--gray-300);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color .15s, border-color .15s;
+}
+
+.button:hover {
+    background-color: var(--gray-50);
+    border-color: var(--gray-400);
+}
+
+.button:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--green-focus);
+}
+
+.icon {
+    width: 22px;
+    height: 22px;
+    color: var(--green-primary);
+}
+
+.text {
+    font-family: var(--font-primary);
+    color: var(--black);
+    font-size: 18px;
+}
+
+@media (max-width: 1500px) {
+    .button {
+        zoom: 0.8;
+    }
+}

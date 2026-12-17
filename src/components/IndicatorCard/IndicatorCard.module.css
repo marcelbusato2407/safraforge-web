@@ -1,0 +1,46 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+    padding: 22px 24px;
+    background-color: var(--white);
+    border: solid 1.8px var(--gray-300);
+    border-radius: 8px;
+    font-family: var(--font-primary);
+}
+
+.title {
+    font-size: 18px;
+    font-weight: 300;
+    color: var(--gray-600);
+}
+
+.value {
+    font-size: 34px;
+    font-weight: 500;
+    color: var(--black);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
+}
+
+.detail {
+    margin-top: auto;
+    font-size: 15px;
+    font-weight: 300;
+    color: var(--gray-600);
+}
+
+@media (max-width: 1500px) {
+    .card {
+        padding: 18px 20px;
+    }
+
+    .title {
+        font-size: 15px;
+    }
+
+    .value {
+        font-size: 28px;
+    }
+}

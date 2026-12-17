@@ -1,0 +1,247 @@
+.container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    min-width: 720px;
+    border-collapse: collapse;
+}
+
+.resizableTable {
+    table-layout: fixed;
+}
+
+.column {
+    position: relative;
+    font-family: var(--font-primary);
+    font-size: 16px;
+    font-weight: 400;
+    text-align: left;
+    padding: 16px;
+    border-bottom: 1px solid #DDD;
+    overflow: hidden;
+}
+
+.resizeHandle {
+    position: absolute;
+    top: 0;
+    right: -5px;
+    width: 10px;
+    height: 100%;
+    cursor: col-resize;
+    user-select: none;
+    touch-action: none;
+    z-index: 1;
+}
+
+.resizeHandle::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 2px;
+    height: 100%;
+    transform: translateX(-50%);
+}
+
+.resizeHandle:hover::after,
+.resizeHandle:active::after {
+    background-color: var(--brown);
+}
+
+.statusColumn {
+    text-align: right;
+}
+
+.sortableColumn {
+    cursor: pointer;
+    user-select: none;
+}
+
+.columnHeader {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.sortIcon {
+    color: var(--gray-600);
+    flex-shrink: 0;
+}
+
+.row {
+    transition: background-color .15s;
+}
+
+.row:hover {
+    background-color: var(--gray-50);
+}
+
+.cell {
+    font-family: var(--font-primary);
+    font-size: 15px;
+    font-weight: 300;
+    text-align: left;
+    padding: 16px;
+    border-bottom: 1px solid #DDD;
+    overflow: hidden;
+}
+
+.statusCell {
+    text-align: right;
+}
+
+.imageCell {
+    width: 96px;
+    padding: 10px 16px;
+}
+
+.thumbnail {
+    display: block;
+    width: 76px;
+    height: 76px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.emptyThumbnail {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    border-radius: 10px;
+    background-color: var(--gray-100);
+    color: var(--gray-600);
+}
+
+.badge {
+    display: inline-block;
+    font-size: 14px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+.badgeGreen {
+    background-color: var(--green-pale);
+}
+
+.badgeRed {
+    background-color: var(--red-pale);
+}
+
+.empty {
+    text-align: center;
+    padding: 32px 16px;
+    font-family: var(--font-primary);
+    font-size: 15px;
+    color: var(--gray-600);
+}
+
+.actionsCell {
+    width: 130px;
+    text-align: center;
+    border-bottom: 1px solid #DDD;
+    white-space: nowrap;
+}
+
+
+.stickyActionsColumn,
+.stickyActionsCell {
+    position: sticky;
+    right: 0;
+    z-index: 2;
+    background-color: var(--white);
+    border-bottom: none;
+    box-shadow: inset 0 -1px 0 #DDD;
+}
+
+.stickyActionsCell {
+    background-color: #FAFAFA;
+}
+
+.row:hover .stickyActionsCell {
+    background-color: var(--gray-50);
+}
+
+.actionButton {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    transition: background-color .15s;
+}
+
+.actionButton:hover {
+    cursor: pointer;
+    background-color: var(--gray-300);
+}
+
+.actionButton:disabled {
+    color: var(--gray-600);
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.actionButton:disabled:hover {
+    background-color: transparent;
+}
+
+.neutral {
+    background-color: var(--gray-150);
+}
+
+.info {
+    background-color: var(--yellow-pale);
+}
+
+.warning {
+    background-color: var(--yellow-light);
+}
+
+.success {
+    background-color: var(--green-pale);
+}
+
+.danger {
+    background-color: var(--red-pale);
+}
+
+.clickableRow {
+    cursor: pointer;
+}
+
+.skeletonRow {
+    pointer-events: none;
+}
+
+.skeletonCell {
+    padding: 16px;
+    border-bottom: 1px solid #DDD;
+}
+
+.skeletonBar {
+    display: block;
+    height: 14px;
+    border-radius: 4px;
+    background: linear-gradient(
+        90deg,
+        var(--gray-50) 25%,
+        var(--gray-100) 50%,
+        var(--gray-50) 75%
+    );
+    background-size: 200% 100%;
+    animation: skeletonShine 1.4s ease-in-out infinite;
+}
+
+@keyframes skeletonShine {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}

@@ -1,0 +1,113 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+    font-family: var(--font-primary);
+}
+
+.summary {
+    font-size: 16px;
+    font-weight: 300;
+    color: var(--black-soft);
+}
+
+.summary strong {
+    font-weight: 500;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.day {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 0;
+    border-radius: 10px;
+    outline: none;
+    cursor: default;
+}
+
+.day:hover,
+.day:focus-visible {
+    background-color: var(--gray-50);
+}
+
+.day:focus-visible {
+    box-shadow: 0 0 0 3px var(--green-focus);
+}
+
+.name {
+    font-size: 15px;
+    font-weight: 300;
+    color: var(--gray-600);
+}
+
+.highlightName {
+    font-weight: 500;
+    color: var(--black);
+}
+
+.cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: calc(100% - 8px);
+    height: 64px;
+    padding: 0 4px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.2;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.emptyCell {
+    background-color: var(--gray-50);
+    color: var(--gray-400);
+    font-weight: 300;
+}
+
+.quantity {
+    font-size: 13px;
+    font-weight: 300;
+    color: var(--gray-600);
+    text-align: center;
+}
+
+.scale {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 300;
+    color: var(--gray-600);
+}
+
+.colorScale {
+    display: flex;
+    gap: 2px;
+}
+
+.colorScale span {
+    width: 20px;
+    height: 10px;
+    border-radius: 2px;
+}
+
+@media (max-width: 1500px) {
+    .cell {
+        height: 56px;
+        font-size: 12px;
+    }
+}

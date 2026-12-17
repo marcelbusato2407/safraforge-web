@@ -1,0 +1,121 @@
+.header {
+    flex-shrink: 0;
+    background-color: var(--white);
+    border-bottom: 1px solid var(--gray-300);
+}
+
+.items {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    padding: 0 46px;
+}
+
+
+.logos {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logoLink {
+    display: flex;
+}
+
+.logo {
+    width: 124px;
+    height: auto;
+}
+
+.separator {
+    width: 1px;
+    height: 36px;
+    background-color: var(--gray-300);
+}
+
+.farmLogo {
+    max-width: 124px;
+    max-height: 40px;
+    object-fit: contain;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 44px;
+    margin-left: 64px;
+}
+
+.userActions {
+    margin-left: auto;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 44px;
+}
+
+.activeAction {
+    text-decoration: underline;
+    text-underline-offset: 8px;
+}
+
+.logout {
+    all: unset;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-primary);
+    color: var(--black);
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.logout:hover {
+    text-decoration: underline;
+    text-underline-offset: 8px;
+}
+
+.logoutIcon {
+    width: 22px;
+    height: 22px;
+}
+
+@media (max-width: 1500px) {
+    .items {
+        height: 54px;
+        padding: 0 20px 0 10px;
+    }
+    .logo {
+        padding: 10px;
+    }
+    .logos {
+        gap: 14px;
+    }
+    .separator {
+        height: 28px;
+        /* compensates the logo padding to keep the separator centered */
+        margin-left: -10px;
+    }
+    .farmLogo {
+        max-height: 31px;
+    }
+    .nav {
+        gap: 30px;
+        margin-left: 40px;
+    }
+    .userActions {
+        gap: 32px;
+    }
+    .logout {
+        font-size: 15px;
+    }
+    .logoutIcon {
+        width: 18px;
+        height: 18px;
+    }
+
+}
+
+
+

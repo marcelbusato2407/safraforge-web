@@ -1,0 +1,30 @@
+:root {
+    --yellow-pale: #FFF4C8;
+    --yellow-light: #ffd83e;
+    --yellow: #FECB00;
+    --yellow-dark: #F3C409;
+    --white: #FFFFFF;
+    --gray-50: #F6F6F6;
+    --gray-100: #EEEEEE;
+    --gray-150: #E9E9E9;
+    --gray-300: #C3C3C3;
+    --gray-400: #A5A5A5;
+    --gray-600: #7B7B7B;
+    --brown: #342525;
+    --black-soft: #1a1a1a;
+    --black: #000000;
+    --green-dark: #09361D;
+    --green-primary: #145A33;
+    --green-primary-hover: #1C7243;
+    --green-focus: rgba(20, 90, 51, 0.18);
+    --green-pale: #d0eccf;
+    --red: #CF1616;
+    --red-pale: #F5B9B9;
+    
+    --font-primary: "Lexend", sans-serif;
+
+    /* Form fields (inputs, selects, date pickers) */
+    --field-radius: 10px;
+    --field-padding: 15px 18px;
+    --field-padding-compact: 10px 13px;
+}

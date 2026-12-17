@@ -1,0 +1,63 @@
+.deliveries {
+    height: 100%;
+    width: 88%;
+    padding: 2rem;
+    padding-top: 1.25rem;
+}
+
+.top {
+    width: 100%;
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.topInputs {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+
+@media (max-width: 1500px) {
+    .topInputs {
+        gap: 16px;
+    }
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.cards > div {
+    width: 100%;
+}
+
+.filterNotice {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    background-color: var(--yellow-pale);
+    font-family: var(--font-primary);
+    font-size: 15px;
+}
+
+.filterNotice button {
+    all: unset;
+    color: var(--green-dark);
+    cursor: pointer;
+}
+
+.filterNotice button:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}

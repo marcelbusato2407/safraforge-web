@@ -1,0 +1,46 @@
+.card {
+    width: 305px;
+    height: 128px;
+    border-radius: 8px;
+    border: solid 1.8px var(--gray-300);
+    display: flex;
+    flex-direction: column;
+    padding: 28px;
+}
+
+.highlight {
+    position: relative;
+    background-color: var(--yellow-pale);
+    border-color: var(--yellow-light);
+}
+
+.highlightIcon {
+    position: absolute;
+    top: 28px;
+    right: 26px;
+    color: var(--brown);
+}
+
+.description {
+    font-family: var(--font-primary);
+    font-size: 18px;
+    color: var(--gray-600);
+    font-weight: 300;
+}
+
+.value {
+    font-family: var(--font-primary);
+    color: var(--black);
+    font-size: 35px;
+    margin-top: 6px;
+}
+
+@media (max-width: 1500px) {
+    .description {
+        font-size: 15px;
+    }
+    .value {
+        font-size: 28px;
+        flex-wrap: wrap;
+    }
+}

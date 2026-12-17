@@ -1,0 +1,153 @@
+.container {
+    font-family: var(--font-primary);
+}
+
+.area {
+    position: relative;
+    width: 100%;
+    border-radius: 8px;
+}
+
+.area:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--green-focus);
+}
+
+.svg {
+    display: block;
+    touch-action: pan-y;
+}
+
+.gridLine {
+    stroke: var(--gray-150);
+    stroke-width: 1px;
+}
+
+.baseline {
+    stroke: var(--gray-300);
+    stroke-width: 1px;
+}
+
+.yAxisLabel,
+.xAxisLabel {
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 300;
+    fill: var(--gray-600);
+    font-variant-numeric: tabular-nums;
+}
+
+.yAxisLabel {
+    text-anchor: end;
+    dominant-baseline: middle;
+}
+
+.xAxisLabel {
+    text-anchor: middle;
+}
+
+.activeXAxisLabel {
+    fill: var(--black);
+    font-weight: 500;
+}
+
+.activeRange {
+    fill: var(--gray-50);
+}
+
+.column {
+    fill: #1E8048;
+    transition: fill 0.12s ease;
+}
+
+.activeColumn {
+    fill: #145A33;
+}
+
+.maxLabel {
+    font-family: var(--font-primary);
+    font-size: 14px;
+    font-weight: 500;
+    fill: var(--black-soft);
+    text-anchor: middle;
+    pointer-events: none;
+}
+
+.empty {
+    position: absolute;
+    inset: 0 0 40px 84px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 300;
+    color: var(--gray-600);
+    pointer-events: none;
+}
+
+.tip {
+    position: absolute;
+    top: 24px;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 14px 16px;
+    background-color: var(--white);
+    border: 1px solid var(--gray-300);
+    border-radius: 12px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14);
+    pointer-events: none;
+}
+
+.tipValue {
+    font-size: 20px;
+    font-weight: 500;
+    color: var(--black);
+}
+
+.tipTitle {
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--gray-600);
+}
+
+.tableContainer {
+    max-height: 360px;
+    overflow-y: auto;
+    border: 1px solid var(--gray-150);
+    border-radius: 8px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: var(--font-primary);
+    font-size: 15px;
+}
+
+.table th {
+    position: sticky;
+    top: 0;
+    padding: 12px 16px;
+    background-color: var(--gray-50);
+    border-bottom: 1px solid #DDD;
+    font-weight: 400;
+    text-align: left;
+}
+
+.table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--gray-150);
+    font-weight: 300;
+    font-variant-numeric: tabular-nums;
+}
+
+.table th:not(:first-child),
+.table td:not(:first-child) {
+    text-align: right;
+}
+
+.table tr:last-child td {
+    border-bottom: none;
+}

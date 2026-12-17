@@ -1,0 +1,14 @@
+.layout {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    overflow: auto;
+    padding: 15px;
+    max-height: 89%;
+}
