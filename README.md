@@ -1,41 +1,38 @@
-# SafraForge Web
+<img width="682" height="178" alt="SafraForge Banner" src="https://github.com/user-attachments/assets/e3aeccac-b0ea-43b7-9e85-6b7e3d0da651" />
+<br></br>
 
-Frontend do **SafraForge**, sistema de gestão para fazendas que produzem e vendem feno, pré-secado e outros produtos.
+![Last commit](https://img.shields.io/github/last-commit/marcelbusato2407/safraforge-web)
 
-## Tecnologias
+**SafraForge** is a web ERP built for farmers to manage sales, deliveries, payments and inventory. This repository contains the frontend; the API lives in [safraforge-api](LINK).
 
-- React 19 com Vite e React Compiler
+## Key features
+
+- Dashboard with key metrics and quick actions
+- Sales: drafts, confirmation, PDF contracts and statistics
+- Deliveries: scheduling, dispatch and completion with returns
+- Payments: installments and payment recording
+- Customers, products and inventory with stock movements
+- PDF reports with filters, custom columns and grouping
+- User management with module-based access control
+
+## Tech stack
+
+- React 19 + Vite (with React Compiler)
 - React Router
 - CSS Modules
 - React Icons
 
-## Funcionalidades
+## Getting started
 
-- Início com indicadores e ações rápidas
-- Vendas (rascunho, confirmação, contrato em PDF, estatísticas)
-- Entregas (programação, saída, conclusão com devolução)
-- Recebimentos (parcelas, baixa, vendas sem parcelas)
-- Clientes, Produtos e Estoque (movimentações e reposição)
-- Relatórios em PDF com filtros, colunas e agrupamentos
-- Configurações: minha conta, dados da fazenda e usuários com acesso por módulo
+Create a `.env` file in the project root:
 
-## Configuração
+```env
+VITE_API_URL=http://localhost:3000
+```
 
-Copie `.env.example` para `.env` e informe o endereço da API em `VITE_API_URL`.
-
-## Como rodar
-
-Requer Node.js 22 ou mais novo.
+Then run:
 
 ```bash
 npm install
 npm run dev
-```
-
-O sistema abre em `http://localhost:5173`. A API ([safraforge-api](../safraforge-api)) precisa estar rodando.
-
-## Build
-
-```bash
-npm run build
 ```
